@@ -1,0 +1,72 @@
+# dependencies (bun install)
+node_modules
+
+# output
+out
+dist
+*.tgz
+
+# code coverage
+coverage
+*.lcov
+
+# logs
+logs
+_.log
+report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
+
+# dotenv environment variable files
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# caches
+.eslintcache
+.cache
+*.tsbuildinfo
+__pycache__/
+*.pyc
+
+# fine-tuning outputs
+/devpilot-finetune/
+
+# HumanEval+ evaluation environment and generated predictions
+/training/evalplus-venv/
+/training/humaneval-results/
+
+# Downloaded and converted third-party training data
+/training/data/external/
+/training/data/agentic_sft_train.jsonl
+/training/data/agentic_sft_clean.jsonl
+/training/data/agentic_sft_small.jsonl
+/training/data/train_small_combined.jsonl
+/training/data/train_combined.jsonl
+
+# Local workspace assets and unrelated projects
+/.vscode/
+/ML/
+/SampleTests/
+/shopping/
+/index.html
+/landing.html
+/shopping.html
+/*.pdf
+/train.csv
+/train.jsonl
+/train_openai.jsonl
+/training/data/
+/training/*.zip
+/training/*.jsonl
+/training/*.pptx
+/training/*.pdf
+/training/*.csv
+/training/*.json
+/training/*.png
+
+# IntelliJ based IDEs
+.idea
+
+# Finder (MacOS) folder config
+.DS_Store
